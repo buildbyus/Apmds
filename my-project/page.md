@@ -22,10 +22,10 @@ There are releases available in both github and itch, but on itch there's a web 
 
 This game uses assets from:
 
-- <a href="https://sketchfab.com/3d-models/60s-office-props-dc00ea320cfa4aad90811080270672db">60's Office Props by SeanNicolas (sketchfab)</a></li>
-- <a href="https://sketchfab.com/3d-models/security-camera-7a4d8b033982421e8a1de6b52e979176">Security Camera by Llop (sketchfab)</a></li>
-- An altered version of <a href="https://sketchfab.com/3d-models/low-poly-drone-3a5eba0df3154257a712fad731a3e4d2">LOW POLY DRONE by Trockk (sketchfab)</a></li>
-- The texture from <a href="https://sketchfab.com/3d-models/city-rooftop-night-skybox-cce0e8aaa10f45ccb234e1aa2a3d5753">City Rooftop Night Skybox by Luis Vidal (sketchfab)</a></li>
-- Some sounds from <a href="https://pixabay.com/">pixabay</a></li>
-- Some textures from <a href="https://polyhaven.com/textures">Poly Haven</a></li>
+- [60's Office Props by SeanNicolas (sketchfab)](https://sketchfab.com/3d-models/60s-office-props-dc00ea320cfa4aad90811080270672db)
+- [Security Camera by Llop (sketchfab)](https://sketchfab.com/3d-models/security-camera-7a4d8b033982421e8a1de6b52e979176)
+- An altered version of [LOW POLY DRONE by Trockk (sketchfab)](https://sketchfab.com/3d-models/low-poly-drone-3a5eba0df3154257a712fad731a3e4d2)
+- The texture from [City Rooftop Night Skybox by Luis Vidal (sketchfab)](https://sketchfab.com/3d-models/city-rooftop-night-skybox-cce0e8aaa10f45ccb234e1aa2a3d5753)
+- Some sounds from [pixabay](https://pixabay.com/)
+- Some textures from [Poly Haven](https://polyhaven.com/textures)
 
