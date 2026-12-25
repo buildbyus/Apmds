@@ -1,7 +1,7 @@
 {
   "publish": false,
-  "name": "My project",
-  "description": "One short sentence that says what it is.",
+  "name": "Operation Spin",
+  "description": "A game about a drone sent by spies to capture secret documents.",
   "language": "en",
   "tags": [
     "game",
@@ -13,19 +13,19 @@
   "cover": "cover.png",
   "links": [
     {
-      "text": "Open the project",
-      "url": "https://example.com"
+      "text": "Play the project",
+      "url": "https://apmds.itch.io/operation-spin"
     }
   ],
-  "repository": "",
+  "repository": "Apmds/operation-spin",
   "people": [
     {
       "github": "Apmds",
       "role": "Creator"
     },
     {
-      "name": "Someone without GitHub",
-      "role": "Music"
+      "github": "goncalo-floro",
+      "role": "Creator"
     }
   ]
 }
