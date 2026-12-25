@@ -2,7 +2,7 @@
 
 A game developed in Godot in a week for [The Very Serious Juniper Dev Game Jam](https://itch.io/jam/theveryseriousjuniperdevgamejam), available to play on [itch](https://apmds.itch.io/operation-spin).
 
-![cover](media/cover.png)
+![cover](cover.png)
 
 ## Story
 
