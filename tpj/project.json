@@ -1,0 +1,25 @@
+{
+  "publish": true,
+  "name": "Hidey Pew Pew",
+  "description": "A top-down 2D clone of the prophunt mode for GMod.",
+  "language": "en",
+  "tags": [
+    "game",
+    "python"
+  ],
+  "color": "#1f7a8c",
+  "pattern": "dots",
+  "font": "normal",
+  "cover": "cover.png",
+  "repository": "Apmds/TPJ-Projeto",
+  "people": [
+    {
+      "github": "Apmds",
+      "role": "Creator"
+    },
+    {
+      "github": "GugaGoncalo",
+      "role": "Creator"
+    }
+  ]
+}
