@@ -1,5 +1,5 @@
 {
-  "publish": false,
+  "publish": true,
   "name": "Operation Spin",
   "description": "A game about a drone sent by spies to capture secret documents.",
   "language": "en",
